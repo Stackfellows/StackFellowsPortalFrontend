@@ -1,0 +1,12 @@
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+  
+  # Agar file ya directory exist karti hai, to usay normal load karo
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteRule ^ - [L]
+  
+  # Agar file nahi milti (React routes), to index.html load karo
+  RewriteRule ^ index.html [L]
+</IfModule>

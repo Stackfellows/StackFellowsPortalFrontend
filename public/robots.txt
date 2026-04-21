@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://skill.stackfellows.com/sitemap.xml
